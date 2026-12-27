@@ -1,4 +1,4 @@
-/* 면접 ATS 서버. 화면 파일을 보여 주고 AI 요청을 대신 보낸다.
+/* 채용 관리 서버. 화면 파일을 보여 주고 AI 요청을 대신 보낸다.
    API 키는 이 컴퓨터(서버)의 환경 변수에만 있고 브라우저로는 가지 않는다. 따로 설치할 패키지는 없다 (Node.js 18 이상). */
 const http = require('http'), fs = require('fs'), path = require('path'), crypto = require('crypto');
 const KEY = process.env.ANTHROPIC_API_KEY || '', CODE = process.env.ACCESS_CODE || '', PORT = +process.env.PORT || 8080, MODEL = process.env.MODEL || 'claude-sonnet-5-6', DAILY = +process.env.DAILY_LIMIT || 200, API = process.env.API_URL || 'https://api.anthropic.com/v1/messages';
